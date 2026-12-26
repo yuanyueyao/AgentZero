@@ -1,0 +1,53 @@
+{
+  "name": "agentzero-default",
+  "expected_model_name": "Qwen3-8B-Base",
+  "model_repo_id": "Qwen/Qwen3-8B-Base",
+  "model": "<PATH_TO_BASE_MODEL>",
+  "tokenizer": "<PATH_TO_INPUT_TOKENIZER>",
+  "environment_prompt": "prompts/m_environment_gym_style_wire_v3.md",
+  "agent_prompt": "prompts/m_agent_required_think_v2.md",
+  "start_iteration": 1,
+  "iterations": 8,
+  "environment_updates": 5,
+  "agent_updates": 5,
+  "first_round_agent_updates": 15,
+  "pool_candidates": 800,
+  "agent_slots": 128,
+  "lr": 0.0001,
+  "generation_memory": 0.3,
+  "max_sequences": 32,
+  "environment_chunk": 8,
+  "fixed_agent_pool": null,
+  "ablation": {
+    "arm": "mainline",
+    "remove_agent_answer_reward": false,
+    "fixed_round1_agent_pool": false
+  },
+  "diagnostics": {
+    "actor_entropy": true
+  },
+  "settings": {
+    "requests": 1,
+    "environment_group": 512,
+    "agent_group": 4,
+    "environment_reward_variant": "format_curriculum_v2",
+    "lambda_agent": 1.0,
+    "environment_tokens": 6144,
+    "environment_context": 12288,
+    "agent_tokens": 4096,
+    "agent_context": 32768,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "beta": 0.01,
+    "clip_low": 0.2,
+    "clip_high": 0.3,
+    "sampling_ratio_max": 3.0,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.01,
+    "random_episodes": 32,
+    "history_references": 0,
+    "seed": 20261014,
+    "world_seed": 0
+  },
+  "source_sha256": {}
+}
